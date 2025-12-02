@@ -1,0 +1,7 @@
+{
+  "name": "codeseeker",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
