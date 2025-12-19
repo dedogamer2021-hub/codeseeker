@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">CodeSeeker</string>
+    <string name="title_activity_main">CodeSeeker</string>
+    <string name="package_name">com.vjhautomation.codeseeker</string>
+    <string name="custom_url_scheme">com.vjhautomation.codeseeker</string>
+</resources>
